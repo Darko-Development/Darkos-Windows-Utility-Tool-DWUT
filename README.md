@@ -171,7 +171,7 @@ Full per-round notes are in `CHANGES-V9.md`. Short version:
 
 
 ---
-Copyright © 2026 Darko / Darko.Dev
+Copyright © 2026 Darko / Darko-Development
 
 ## Darko's Windows Utility Tool — Non-Commercial, No-Rebranding License and End-User License Agreement
 
